@@ -193,9 +193,12 @@ function CredentialRow({ entry }: { entry: CredentialRecognition }) {
             </dd>
           </div>
 
-          <MetaSeparator />
-
-          <DateTerm label="Issued on" date={date} />
+          {credential.credentialID !== "In Progress" && (
+            <>
+              <MetaSeparator />
+              <DateTerm label="Issued on" date={date} />
+            </>
+          )}
         </dl>
       </div>
 
