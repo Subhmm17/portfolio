@@ -1,5 +1,5 @@
 import { addQueryParams } from "@/utils/url"
-import { BoxIcon, InfinityIcon, LinkIcon } from "lucide-react"
+import { BoxIcon, LinkIcon } from "lucide-react"
 
 import { UTM_PARAMS } from "@/config/site"
 import {
@@ -28,10 +28,6 @@ export function ProjectItem({
   className?: string
   project: Project
 }) {
-  const { start, end } = project.period
-  const isOngoing = !end
-  const isSinglePeriod = end === start
-
   return (
     <Collapsible className={className} defaultOpen={project.isExpanded}>
       {/* Only the title is the trigger (accordion pattern); its overlay keeps
@@ -41,32 +37,12 @@ export function ProjectItem({
 
         <div className="flex flex-1 items-center gap-2 border-l border-dashed border-line p-4">
           <div className="flex-1">
-            <h3 className="mb-1 leading-snug font-medium text-balance">
+            <h3 className="leading-snug font-medium text-balance">
               <CollapsibleTrigger className="text-left">
                 <span className="absolute inset-0" aria-hidden />
                 {project.title}
               </CollapsibleTrigger>
             </h3>
-
-            <dl className="text-sm text-muted-foreground">
-              <dt className="sr-only">Period</dt>
-              <dd className="flex items-center gap-0.5">
-                <span>{start}</span>
-                {!isSinglePeriod && (
-                  <>
-                    <span className="font-mono">—</span>
-                    {isOngoing ? (
-                      <InfinityIcon
-                        className="size-4.5 translate-y-[0.5px]"
-                        aria-label="Present"
-                      />
-                    ) : (
-                      <span>{end}</span>
-                    )}
-                  </>
-                )}
-              </dd>
-            </dl>
           </div>
 
           <Tooltip>
