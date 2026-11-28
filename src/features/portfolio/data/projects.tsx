@@ -1,3 +1,10 @@
+import {
+  ChartLineIcon,
+  DatabaseIcon,
+  GitBranchIcon,
+  ShieldCheckIcon,
+} from "lucide-react"
+
 import type { Project } from "../types/projects"
 
 export const PROJECTS: Project[] = [
@@ -8,6 +15,7 @@ export const PROJECTS: Project[] = [
       start: "2024",
     },
     link: "https://github.com/Subhmm17",
+    icon: <GitBranchIcon />,
     skills: [
       "ArgoCD",
       "Helm",
@@ -29,6 +37,7 @@ export const PROJECTS: Project[] = [
       start: "2024",
     },
     link: "https://github.com/Subhmm17",
+    icon: <ChartLineIcon />,
     skills: [
       "GCP",
       "BigQuery",
@@ -50,6 +59,7 @@ export const PROJECTS: Project[] = [
       start: "2025",
     },
     link: "https://github.com/Subhmm17",
+    icon: <DatabaseIcon />,
     skills: ["MongoDB Atlas", "Terraform", "AWS", "GCP", "Migration"],
     description: `Led Atlas architecture consolidation and cost optimization for production workloads.
 - Authored the MongoDB Atlas architecture/reorganization roadmap and executed live AWS-to-GCP Atlas migration.
@@ -63,6 +73,7 @@ export const PROJECTS: Project[] = [
       start: "2023",
     },
     link: "https://github.com/Subhmm17",
+    icon: <ShieldCheckIcon />,
     skills: [
       "AWS",
       "Transit Gateway",
