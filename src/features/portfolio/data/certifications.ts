@@ -10,9 +10,9 @@ export const CERTIFICATIONS: Certification[] = [
       "https://aws.amazon.com/certification/certified-solutions-architect-associate/",
   },
   {
-    title: "Certified Kubernetes Administrator (CKA)",
+    title: "Certified Kubernetes Administrator (CKA) — In Progress",
     issuer: "The Linux Foundation",
-    issueDate: "2026-11-01",
+    issueDate: "2026-05-01",
     credentialID: "In Progress",
     credentialURL:
       "https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/",
