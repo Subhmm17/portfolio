@@ -48,6 +48,8 @@
   --color-success: var(--success);
   --color-destructive: var(--destructive);
   --color-link: var(--link);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
   --color-dimension: var(--dimension);
   --color-dimension-foreground: var(--dimension-foreground);
   --color-surface: var(--surface);
@@ -198,7 +200,7 @@
 }
 
 @utility stripe-divider {
-  @apply relative h-8;
+  @apply relative h-8 [--pattern-foreground:color-mix(in_oklab,var(--color-brand)_18%,var(--color-line))];
   &:before {
     content: "";
     @apply absolute left-[-100vw] -z-1 h-full w-[200vw] diagonal-stripes;
@@ -317,6 +319,10 @@
 
   /* blue-700 */
   --link: oklch(0.488 0.243 264.376);
+
+  /* emerald - subtle SRE accent */
+  --brand: oklch(0.596 0.145 163.225);
+  --brand-foreground: oklch(0.985 0 0);
 
   --dimension: color-mix(
     in oklab,
@@ -477,6 +483,10 @@
 
   /* blue-500 */
   --link: oklch(0.623 0.214 259.815);
+
+  /* emerald - subtle SRE accent */
+  --brand: oklch(0.765 0.177 163.223);
+  --brand-foreground: oklch(0.141 0.005 285.823);
 
   --dimension: color-mix(
     in oklab,

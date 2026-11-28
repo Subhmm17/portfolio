@@ -28,7 +28,7 @@ export function SocialLinks() {
                 <TooltipTrigger
                   render={
                     <Button
-                      className="[&_svg:not([class*='size-'])]:size-4.5"
+                      className="[&_svg:not([class*='size-'])]:size-4.5 hover:text-brand"
                       variant="eink"
                       size="icon-sm"
                       nativeButton={false}

@@ -10,11 +10,15 @@ export function ProfileHeader() {
     <div className="screen-line-top screen-line-bottom grid grid-cols-[auto_1fr] grid-rows-[1fr_auto] overflow-y-clip border-x border-x-line after:z-1">
       <figure className="relative col-span-2 flex min-h-32 items-end justify-end p-4 sm:col-span-1 sm:col-start-2 sm:min-h-40 sm:p-6">
         <div
-          className="text-right font-mono text-[11px] leading-relaxed tracking-wide text-muted-foreground/70 select-none"
+          className="text-right font-mono text-[11px] leading-relaxed tracking-wide select-none"
           aria-hidden
         >
-          <div>reliability · scale · automation</div>
-          <div>kubernetes · cloud · gitops</div>
+          <div className="text-brand/80 dark:text-brand/70">
+            reliability · scale · automation
+          </div>
+          <div className="text-muted-foreground/70">
+            kubernetes · cloud · gitops
+          </div>
         </div>
       </figure>
 
