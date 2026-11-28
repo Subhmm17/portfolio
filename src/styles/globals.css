@@ -253,8 +253,8 @@
 }
 
 :root {
-  /* white */
-  --background: oklch(1 0 0);
+  /* subtle cool off-white for trust/professional feel */
+  --background: oklch(0.986 0.003 255);
 
   /* zinc-950 */
   --foreground: oklch(0.141 0.005 285.823);

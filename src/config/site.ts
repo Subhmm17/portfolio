@@ -39,7 +39,7 @@ export const LICENSE = {
 }
 
 export const META_THEME_COLORS = {
-  light: "#ffffff",
+  light: "#f7f9fc",
   dark: "#09090b",
 }
 
