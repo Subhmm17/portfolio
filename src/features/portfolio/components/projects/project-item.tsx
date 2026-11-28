@@ -32,8 +32,10 @@ export function ProjectItem({
     <Collapsible className={className} defaultOpen={project.isExpanded}>
       {/* Only the title is the trigger (accordion pattern); its overlay keeps
           the whole row clickable, while the project link sits above it. */}
-      <div className="relative flex items-center hover:bg-accent-muted">
-        <IconTile className="mx-4">{project.icon ?? <BoxIcon />}</IconTile>
+      <div className="group/project relative flex items-center hover:bg-accent-muted">
+        <IconTile className="mx-4 transition-colors group-hover/project:text-brand">
+          {project.icon ?? <BoxIcon />}
+        </IconTile>
 
         <div className="flex flex-1 items-center gap-2 border-l border-dashed border-line p-4">
           <div className="flex-1">

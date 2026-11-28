@@ -76,8 +76,10 @@ function AwardRow({ entry }: { entry: AwardRecognition }) {
     <Collapsible>
       {/* Only the title is the trigger (accordion pattern); its overlay keeps
           the whole row clickable, while the paperclip link sits above it. */}
-      <div className="relative flex items-center hover:bg-accent-muted">
-        <IconTile className="mx-4">{award.icon ?? <CrownIcon />}</IconTile>
+      <div className="group/recognition relative flex items-center hover:bg-accent-muted">
+        <IconTile className="mx-4 transition-colors group-hover/recognition:text-brand">
+          {award.icon ?? <CrownIcon />}
+        </IconTile>
 
         <div className="flex flex-1 items-center gap-2 border-l border-dashed border-line p-4">
           <div className="flex-1">
@@ -159,8 +161,8 @@ function CredentialRow({ entry }: { entry: CredentialRecognition }) {
   const { kind, credential, date } = entry
 
   return (
-    <div className="relative flex items-center pr-4 hover:bg-accent-muted">
-      <IconTile className="mx-4">
+    <div className="group/recognition relative flex items-center pr-4 hover:bg-accent-muted">
+      <IconTile className="mx-4 transition-colors group-hover/recognition:text-brand">
         {(credential.issuerIconName
           ? ISSUER_ICONS[credential.issuerIconName]
           : null) ?? <CircleCheckBigIcon />}
@@ -193,7 +195,7 @@ function CredentialRow({ entry }: { entry: CredentialRecognition }) {
         </dl>
       </div>
 
-      <ArrowUpRightIcon className="size-4 text-muted-foreground" />
+      <ArrowUpRightIcon className="size-4 text-muted-foreground transition-colors group-hover/recognition:text-brand" />
     </div>
   )
 }

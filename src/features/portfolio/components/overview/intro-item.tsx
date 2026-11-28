@@ -1,7 +1,20 @@
 import { cn } from "@/lib/utils"
+import { IconTile } from "@/components/ui/icon-tile"
 
-// Kept under the IntroItem* slot naming; the tile itself is shared site-wide.
-export { IconTile as IntroItemIcon } from "@/components/ui/icon-tile"
+export function IntroItemIcon({
+  className,
+  ...props
+}: React.ComponentProps<typeof IconTile>) {
+  return (
+    <IconTile
+      className={cn(
+        "text-brand/80 [&_svg]:text-brand [&_svg]:opacity-80",
+        className
+      )}
+      {...props}
+    />
+  )
+}
 
 export function IntroItem({
   className,
