@@ -6,7 +6,7 @@ import { SITE_OPEN_GRAPH } from "@/config/site"
 import { JsonLdScript } from "@/lib/json-ld"
 import { absoluteUrl, cn } from "@/lib/utils"
 
-import { Education } from "@/features/portfolio/components/education"
+
 import { Experiences } from "@/features/portfolio/components/experiences"
 import { FrameWidthDimension } from "@/features/portfolio/components/frame-width-dimension"
 import { Hello } from "@/features/portfolio/components/hello"
@@ -55,9 +55,6 @@ export default function HomePage() {
           <Separator />
 
           <TechStack />
-          <Separator />
-
-          <Education />
           <Separator />
 
           <Recognition />
