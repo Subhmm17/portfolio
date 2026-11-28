@@ -27,12 +27,12 @@ export function ProfileHeader() {
           <div className="-mx-px my-0 flex outline-none">
             <div className="relative z-10 size-30 rounded-full min-[24rem]:size-32 sm:size-40">
               <img
-                className="block size-full rounded-[inherit] object-cover select-none dark:hidden"
+                className="block size-full rounded-[inherit] object-cover grayscale contrast-110 select-none dark:hidden"
                 src={USER.avatarOutline}
                 alt="Avatar outline style"
               />
               <img
-                className="hidden size-full rounded-[inherit] object-cover select-none dark:block"
+                className="hidden size-full rounded-[inherit] object-cover grayscale contrast-110 brightness-105 select-none dark:block"
                 src={USER.avatarMonochrome}
                 alt="Avatar monochrome style"
               />
