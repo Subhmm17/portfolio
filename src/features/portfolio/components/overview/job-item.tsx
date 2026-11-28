@@ -50,12 +50,12 @@ export function JobItem({
 
 function getJobIcon(title: string) {
   if (/(developer|engineer)/i.test(title)) {
-    return <CodeXmlIcon />
+    return <CodeXmlIcon className="text-brand" />
   }
 
   if (/(founder|co-founder)/i.test(title)) {
-    return <LightbulbIcon />
+    return <LightbulbIcon className="text-brand" />
   }
 
-  return <BriefcaseBusinessIcon />
+  return <BriefcaseBusinessIcon className="text-brand" />
 }

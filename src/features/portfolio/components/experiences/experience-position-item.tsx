@@ -44,7 +44,11 @@ export function ExperiencePositionItem({
         )}
       >
         <div className="relative z-1 mb-1 flex items-start gap-3 text-base">
-          <IconTile>{position.icon ?? <BriefcaseBusinessIcon />}</IconTile>
+          <IconTile
+            className={cn(isOngoing && "text-brand ring-1 ring-brand/20")}
+          >
+            {position.icon ?? <BriefcaseBusinessIcon />}
+          </IconTile>
 
           <h4 className="flex-1 font-medium text-balance">{position.title}</h4>
 
@@ -76,7 +80,7 @@ export function ExperiencePositionItem({
               <span className="font-mono">—</span>
               {isOngoing ? (
                 <InfinityIcon
-                  className="size-4.5 translate-y-[0.5px]"
+                  className="size-4.5 translate-y-[0.5px] text-brand"
                   aria-label="Present"
                   strokeWidth={1.5}
                 />
