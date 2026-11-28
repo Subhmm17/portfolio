@@ -13,18 +13,24 @@ export const EXPERIENCES: Experience[] = [
     positions: [
       {
         id: "1",
-        title: "Site Reliability Engineer",
+        title: "Senior DevOps Engineer",
         employmentPeriod: {
-          start: "08.2023",
+          start: "08.2022",
         },
         employmentType: "Full-time",
         icon: <CodeXmlIcon />,
-        description: `- Re-platformed 39 mobility microservices to a single ArgoCD + Helm GitOps model with zero-downtime cutovers and Argo Rollouts canaries.
-- Identified $400K+/yr in GCP savings through billing-export audits and reclaimed orphaned disks, snapshots, IPs, and keys; reduced GKE compute cost by 66%.
-- Led MongoDB Atlas cost and architecture consolidation, including live AWS to GCP migration and M400 to M200 downscale planning.
-- Supported PCI DSS 4.0 Level 1 AWS infrastructure with Transit Gateway hub-and-spoke, isolated cardholder VPCs, and Aurora Global Database DR across KR/US/LatAm.
-- Built SLO burn-rate alerting and improved observability with Datadog, Prometheus/Thanos, Grafana Loki/Alloy, and GCP IAP.
-- Operated 550+ production replicas on GKE with topology-spread constraints, Server-Side Apply, and root-cause incident response for 4 P0 outages.`,
+        description: `**Mobility platform (GCP / GKE)**
+- Led migration of 39 mobility microservices from Skaffold/Kustomize to a unified Helm + ArgoCD GitOps platform, with Argo Rollouts canaries and External Secrets Operator.
+- Resolved 4 customer-facing P0 incidents through root-cause fixes; set up SLO burn-rate alerting and eliminated ~48,000 daily Prometheus scrape errors.
+- Right-sized GKE capacity and autoscaling limits, cutting node-pool ceilings and per-node Datadog monitoring cost by 66%; built an 8-cost-center GCP optimization plan.
+- Implemented Cloud Custodian policy-as-code governance (22 policies/env), decommissioned a dev GCP project in ~30 days, and added production budget alerts.
+- Led MongoDB Atlas M400→M200 downscale, migrated 101 Atlas alerts to Terraform, and executed live AWS-to-GCP Atlas migration.
+
+**Fintech platform (AWS / PCI DSS 4.0 Level 1)**
+- Designed multi-account, multi-region AWS Transit Gateway hub-and-spoke across 8 environments in KR/MX/US, with isolated cardholder-data VPCs.
+- Enabled cross-region DR with Aurora Global Database across KR/US/LatAm and ran card/payment workloads on ECS Fargate and Lambda.
+- Drove infrastructure side of PCI DSS 4.0 Level 1 certification (QSA signed-off): segmentation testing, IAM least-privilege remediation, Secureframe evidence, and US audit at 98%.
+- Hardened edge security: TLS 1.3/PFS on internet-facing endpoints, Cloud Armor rate limits, Security Hub/GuardDuty/CloudTrail into CrowdStrike Falcon SIEM, Wiz CSPM, and GitHub OIDC.`,
         skills: [
           "Kubernetes",
           "GKE",
@@ -33,11 +39,13 @@ export const EXPERIENCES: Experience[] = [
           "Terraform",
           "GCP",
           "AWS",
+          "ECS Fargate",
+          "Aurora Global DB",
           "Datadog",
           "Prometheus",
-          "Grafana",
+          "Cloud Custodian",
+          "PCI DSS 4.0",
           "FinOps",
-          "PCI DSS",
         ],
         isExpanded: true,
       },

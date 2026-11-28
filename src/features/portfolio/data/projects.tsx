@@ -14,16 +14,16 @@ export const PROJECTS: Project[] = [
       "Argo Rollouts",
       "Kubernetes",
       "GKE",
-      "GitOps",
+      "External Secrets",
     ],
-    description: `Re-platformed 39 mobility microservices into a single ArgoCD + Helm GitOps model.
-- Enabled zero-downtime cutovers across services with standardized deployment patterns.
-- Implemented Argo Rollouts canaries for safer progressive delivery.
-- Improved deployment consistency and reduced operational risk during releases.`,
+    description: `Re-platformed 39 mobility microservices from fragmented Skaffold/Kustomize setups into a unified ArgoCD + Helm GitOps model.
+- Built the ArgoCD proof of concept and moved the first production service to production in 2 days.
+- Authored a shared Helm chart, phased cutovers that adopt live resources in place, and Argo Rollouts canary templates with automated rollback validation.
+- Introduced External Secrets Operator, standardized DORA metrics, and authored developer onboarding/runbooks.`,
     isExpanded: true,
   },
   {
-    id: "cloud-finops-automation",
+    id: "cloud-governance-finops",
     title: "Cloud Governance & FinOps Automation",
     period: {
       start: "2024",
@@ -33,13 +33,15 @@ export const PROJECTS: Project[] = [
       "GCP",
       "BigQuery",
       "Cloud Custodian",
+      "Terraform",
       "FinOps",
-      "Automation",
+      "GKE",
     ],
-    description: `Built cloud governance and cost-optimization workflows for GCP infrastructure.
-- Identified $400K+/yr in potential GCP savings through billing-export audits.
-- Reclaimed orphaned disks, snapshots, IPs, and keys.
-- Reduced GKE compute cost by 66% through node-pool and workload optimization.`,
+    description: `Built cost-optimization and governance workflows across 8 GCP cost centers.
+- Used billing-export analysis to identify savings opportunities across CUDs, log retention, Cloud SQL, disk waste, and monitoring volume.
+- Implemented Cloud Custodian policy-as-code, scaling to 22 policies per environment in 20 days with Slack/dashboard reporting.
+- Right-sized GKE capacity by consolidating node pools and lowering autoscaling limits, reducing per-node Datadog monitoring cost by 66%.
+- Decommissioned a dev GCP project in ~30 days, removing 42 deployments, 6 add-ons, 8 Redis instances, and 16 static IPs.`,
   },
   {
     id: "mongodb-atlas-consolidation",
@@ -48,14 +50,14 @@ export const PROJECTS: Project[] = [
       start: "2025",
     },
     link: "https://github.com/Subhmm17",
-    skills: ["MongoDB Atlas", "AWS", "GCP", "Migration", "Cost Optimization"],
-    description: `Led architecture and cost consolidation for MongoDB Atlas.
-- Created an architecture roadmap for consolidation and cost control.
-- Executed live AWS to GCP migration planning and execution.
-- Drove M400 to M200 downscale planning while maintaining performance requirements.`,
+    skills: ["MongoDB Atlas", "Terraform", "AWS", "GCP", "Migration"],
+    description: `Led Atlas architecture consolidation and cost optimization for production workloads.
+- Authored the MongoDB Atlas architecture/reorganization roadmap and executed live AWS-to-GCP Atlas migration.
+- Led M400→M200 production downscale backed by feasibility assessment, downscale runbook, and controlled node resync.
+- Migrated 101 manually created Atlas alerts into Terraform in batched imports with zero resource destruction.`,
   },
   {
-    id: "pci-dss-platform",
+    id: "pci-dss-aws-platform",
     title: "PCI DSS 4.0 Level 1 AWS Platform",
     period: {
       start: "2023",
@@ -65,12 +67,14 @@ export const PROJECTS: Project[] = [
       "AWS",
       "Transit Gateway",
       "Aurora Global Database",
-      "PCI DSS",
-      "Disaster Recovery",
+      "ECS Fargate",
+      "PCI DSS 4.0",
+      "Terraform",
     ],
-    description: `Supported infrastructure for a stablecoin card-issuing platform on AWS.
-- Implemented Transit Gateway hub-and-spoke networking with isolated cardholder VPCs.
-- Supported cross-region disaster recovery with Aurora Global Database across KR/US/LatAm.
-- Contributed to PCI DSS 4.0 Level 1 compliance-oriented infrastructure controls.`,
+    description: `Designed and hardened multi-region AWS infrastructure for a B2B stablecoin-backed card issuing platform.
+- Built Transit Gateway hub-and-spoke across 8 environments in KR/MX/US with fully isolated cardholder-data VPCs.
+- Enabled cross-region DR with Aurora Global Database and ran card/payment workloads on ECS Fargate and Lambda.
+- Drove PCI DSS 4.0 Level 1 infrastructure certification (QSA signed-off), including segmentation testing, IAM remediation, Secureframe evidence, and US audit at 98%.
+- Centralized security telemetry into CrowdStrike Falcon SIEM and hardened edge TLS to 1.3/PFS.`,
   },
 ]

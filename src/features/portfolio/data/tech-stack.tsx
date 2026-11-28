@@ -38,6 +38,12 @@ export const TECH_STACK: TechStack[] = [
     categories: ["GitOps"],
   },
   {
+    key: "argo-rollouts",
+    title: "Argo Rollouts",
+    href: "https://argoproj.github.io/rollouts/",
+    categories: ["GitOps"],
+  },
+  {
     key: "docker",
     title: "Docker",
     href: "https://www.docker.com",
@@ -48,6 +54,12 @@ export const TECH_STACK: TechStack[] = [
     title: "GitHub Actions",
     href: "https://github.com/features/actions",
     categories: ["CI/CD"],
+  },
+  {
+    key: "datadog",
+    title: "Datadog",
+    href: "https://www.datadoghq.com",
+    categories: ["Observability"],
   },
   {
     key: "prometheus",
@@ -62,10 +74,22 @@ export const TECH_STACK: TechStack[] = [
     categories: ["Observability"],
   },
   {
-    key: "datadog",
-    title: "Datadog",
-    href: "https://www.datadoghq.com",
-    categories: ["Observability"],
+    key: "cloud-custodian",
+    title: "Cloud Custodian",
+    href: "https://cloudcustodian.io",
+    categories: ["Governance"],
+  },
+  {
+    key: "mongodb-atlas",
+    title: "MongoDB Atlas",
+    href: "https://www.mongodb.com/atlas",
+    categories: ["Database"],
+  },
+  {
+    key: "redis",
+    title: "Redis",
+    href: "https://redis.io",
+    categories: ["Database"],
   },
   {
     key: "linux",
@@ -84,11 +108,5 @@ export const TECH_STACK: TechStack[] = [
     title: "Bash",
     href: "https://www.gnu.org/software/bash/",
     categories: ["Language"],
-  },
-  {
-    key: "mongodb",
-    title: "MongoDB Atlas",
-    href: "https://www.mongodb.com/atlas",
-    categories: ["Database"],
   },
 ]
