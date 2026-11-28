@@ -15,7 +15,7 @@ export const USER: User = {
   ],
   address: "Indore, India",
   phoneNumberB64: "KzkxODk2MjQzNTM2OA==", // E.164 format, base64 encoded
-  emailB64: "c2h1YmhhbS5taXNocmExNzYzQGdtYWlsLmNvbQ==", // base64 encoded
+  emailB64: "c2h1YmhhbS5tMTc2M0BlbWFpbC5jb20=", // base64 encoded
   website: "https://github.com/Subhmm17",
   jobTitle: "Senior DevOps Engineer",
   jobs: [

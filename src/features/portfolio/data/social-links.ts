@@ -14,8 +14,8 @@ export const SOCIAL = {
   },
   linkedin: {
     title: "LinkedIn",
-    handle: "shubham-mishra",
-    href: "https://linkedin.com/in/Shubham%20Mishra",
+    handle: "shubham-mishra2003",
+    href: "https://www.linkedin.com/in/shubham-mishra2003",
     sameAs: true,
   },
 } satisfies Record<string, SocialProfile>
