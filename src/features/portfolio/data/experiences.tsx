@@ -6,7 +6,6 @@ export const EXPERIENCES: Experience[] = [
   {
     id: "flah-cloud",
     companyName: "FLAH Cloud",
-    companyLogo: "/images/companies/flah-cloud.svg",
     companyWebsite: "https://flahcloud.com",
     location: "Indore, India",
     locationType: "Remote",
