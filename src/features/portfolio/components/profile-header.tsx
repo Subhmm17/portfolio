@@ -8,9 +8,17 @@ import { VerifiedIcon } from "./verified-icon"
 export function ProfileHeader() {
   return (
     <div className="screen-line-top screen-line-bottom grid grid-cols-[auto_1fr] grid-rows-[1fr_auto] overflow-y-clip border-x border-x-line after:z-1">
-      <figure className="relative col-span-2 flex min-h-32 items-end justify-end p-4 sm:col-span-1 sm:col-start-2 sm:min-h-40 sm:p-6">
+      <figure className="relative col-span-2 flex min-h-32 items-end justify-end overflow-hidden p-4 sm:col-span-1 sm:col-start-2 sm:min-h-40 sm:p-6">
         <div
-          className="text-right font-mono text-[11px] leading-relaxed tracking-wide select-none"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,var(--color-brand)_0%,transparent_55%)] opacity-[0.08] dark:opacity-[0.12]"
+          aria-hidden
+        />
+        <div
+          className="pointer-events-none absolute -right-8 -top-8 size-32 rounded-full bg-brand/10 blur-2xl dark:bg-brand/15"
+          aria-hidden
+        />
+        <div
+          className="relative text-right font-mono text-[11px] leading-relaxed tracking-wide select-none"
           aria-hidden
         >
           <div className="text-brand/80 dark:text-brand/70">
@@ -36,7 +44,7 @@ export function ProfileHeader() {
                 src={USER.avatarMonochrome}
                 alt="Avatar monochrome style"
               />
-              <div className="pointer-events-none absolute inset-0 rounded-[inherit] inset-ring-1 inset-ring-foreground dark:inset-ring-foreground/20" />
+              <div className="pointer-events-none absolute inset-0 rounded-[inherit] inset-ring-1 inset-ring-brand/30 dark:inset-ring-brand/40" />
 
 
             </div>
