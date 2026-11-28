@@ -1,158 +1,76 @@
-import { ChanhDaiMark } from "@/components/chanhdai-mark"
-import {
-  QuaricIcon,
-  ReactWheelPickerIcon,
-  ZaDarkIcon,
-} from "@/components/icons"
-
 import type { Project } from "../types/projects"
 
 export const PROJECTS: Project[] = [
   {
-    id: "react-wheel-picker",
-    title: "React Wheel Picker",
+    id: "gitops-delivery-platform",
+    title: "GitOps Delivery Platform",
     period: {
-      start: "05.2025",
+      start: "2024",
     },
-    link: "https://react-wheel-picker.chanhdai.com",
+    link: "https://github.com/Subhmm17",
     skills: [
-      "Open Source",
-      "React",
-      "TypeScript",
-      "Monorepo",
-      "Turborepo",
-      "pnpm-workspace",
-      "Package Publishing",
-      "NPM Registry",
-      "GitHub Actions",
+      "ArgoCD",
+      "Helm",
+      "Argo Rollouts",
+      "Kubernetes",
+      "GKE",
+      "GitOps",
     ],
-    description: `iOS-like wheel picker for React with smooth inertia scrolling and infinite loop support. / Backed by [▲ Vercel OSS Program](https://vercel.com/blog/summer-2025-oss-program#react-wheel-picker)
-- Natural touch scrolling with smooth inertia, mouse drag and scroll for desktop
-- Infinite loop scrolling
-- Unstyled core for complete style customization
-- Full keyboard navigation and type-ahead search
-`,
-    icon: <ReactWheelPickerIcon />,
+    description: `Re-platformed 39 mobility microservices into a single ArgoCD + Helm GitOps model.
+- Enabled zero-downtime cutovers across services with standardized deployment patterns.
+- Implemented Argo Rollouts canaries for safer progressive delivery.
+- Improved deployment consistency and reduced operational risk during releases.`,
     isExpanded: true,
   },
   {
-    id: "chanhdaidotcom",
-    title: "chanhdai.com",
+    id: "cloud-finops-automation",
+    title: "Cloud Governance & FinOps Automation",
     period: {
-      start: "01.2025",
+      start: "2024",
     },
-    link: "https://github.com/ncdai/chanhdai.com",
+    link: "https://github.com/Subhmm17",
     skills: [
-      "Open Source",
-      "Next.js 16",
-      "Tailwind CSS v4",
-      "Radix UI",
-      "Base UI",
-      "Motion",
-      "shadcn/ui",
-      "shadcn registry",
-      "Vercel",
+      "GCP",
+      "BigQuery",
+      "Cloud Custodian",
+      "FinOps",
+      "Automation",
     ],
-    description: "A pixel-perfect dev portfolio and shadcn registry.",
-    icon: <ChanhDaiMark />,
+    description: `Built cloud governance and cost-optimization workflows for GCP infrastructure.
+- Identified $400K+/yr in potential GCP savings through billing-export audits.
+- Reclaimed orphaned disks, snapshots, IPs, and keys.
+- Reduced GKE compute cost by 66% through node-pool and workload optimization.`,
   },
   {
-    id: "quaricdotcom",
-    title: "quaric.com",
+    id: "mongodb-atlas-consolidation",
+    title: "MongoDB Atlas Cost & Architecture Consolidation",
     period: {
-      start: "03.2024",
-      end: "07.2025",
+      start: "2025",
     },
-    link: "https://quaric.com",
-    skills: [
-      "Company Project",
-      "Next.js 15",
-      "Tailwind CSS v3",
-      "shadcn/ui",
-      "Strapi 5",
-      "VNPAY-QR",
-      "Docker",
-      "Docker Compose",
-      "NGINX",
-    ],
-    icon: <QuaricIcon />,
+    link: "https://github.com/Subhmm17",
+    skills: ["MongoDB Atlas", "AWS", "GCP", "Migration", "Cost Optimization"],
+    description: `Led architecture and cost consolidation for MongoDB Atlas.
+- Created an architecture roadmap for consolidation and cost control.
+- Executed live AWS to GCP migration planning and execution.
+- Drove M400 to M200 downscale planning while maintaining performance requirements.`,
   },
   {
-    id: "zadark",
-    title: "ZaDark",
+    id: "pci-dss-platform",
+    title: "PCI DSS 4.0 Level 1 AWS Platform",
     period: {
-      start: "01.2022",
+      start: "2023",
     },
-    link: "https://zadark.com",
+    link: "https://github.com/Subhmm17",
     skills: [
-      "Pet Project",
-      "Open Source",
-      "Browser Extension",
-      "CLI",
-      "Docusaurus 3",
+      "AWS",
+      "Transit Gateway",
+      "Aurora Global Database",
+      "PCI DSS",
+      "Disaster Recovery",
     ],
-    description: `ZaDark adds Dark Mode, anti-peeking, customizable fonts, backgrounds, and more to Zalo Web and PC.
-- Earned 10M+ VND in net sales from a paid Safari Extension*
-- 80k+ downloads on SourceForge* (awarded Community Leader badge by SourceForge)
-- 30k+ active users via Chrome Web Store*
-- Bronze Medal — 10th Design, Manufacturing, and Application Award 2022
-
-<p class="text-muted-foreground">* Peak metrics.</p>
-`,
-    icon: <ZaDarkIcon />,
-  },
-  {
-    id: "penphy",
-    title: "Penphy",
-    period: {
-      start: "01.2019",
-      end: "08.2019",
-    },
-    link: "https://www.youtube.com/watch?v=EdU7rUO-UA4",
-    skills: ["Startup Project", "JavaScript", "React Native"],
-    description: "2nd Prize — Business Startup Competition 2019",
-  },
-  {
-    id: "unlimitedstudy",
-    title: "UnlimitedStudy",
-    period: {
-      start: "01.2017",
-      end: "08.2018",
-    },
-    link: "https://muctim.tuoitre.vn/cong-cu-ho-tro-viec-day-va-hoc-55107.htm",
-    skills: [
-      "National Competition",
-      "Creative Software",
-      "PHP",
-      "Laravel 4",
-      "MySQL",
-      "jQuery",
-      "Bootstrap 3",
-    ],
-    description: `UnlimitedStudy is a website that provides teaching and learning support tools for teachers and students.
-- 3rd Prize — National Science and Engineering Fair 2018 (ViSEF)
-- 3rd Prize — National Young Informatics Contest 2018
-- Reached 7k+ users, mainly high school students in Can Tho City
-- Pilot implemented in high schools across Can Tho City with English quizzes, supervised by English subject specialists from the Can Tho City Department of Education and Training`,
-  },
-  {
-    id: "study-english",
-    title: "Study English",
-    period: {
-      start: "11.2016",
-      end: "12.2017",
-    },
-    link: "https://www.youtube.com/watch?v=OYgugvjqU4A",
-    skills: [
-      "National Competition",
-      "Creative Software",
-      "PHP",
-      "Laravel 4",
-      "MySQL",
-    ],
-    description: `Study English is a free, mobile-friendly website for high school English learning, offering vocabulary, quizzes, listening practice, and more.
-- Consolation Prize — National Youth and Children’s Creativity Contest 2016
-- 1st Prize — Can Tho City Youth and Children’s Creativity Contest 2016
-- Consolation Prize — Can Tho City Young Informatics Contest 2016`,
+    description: `Supported infrastructure for a stablecoin card-issuing platform on AWS.
+- Implemented Transit Gateway hub-and-spoke networking with isolated cardholder VPCs.
+- Supported cross-region disaster recovery with Aurora Global Database across KR/US/LatAm.
+- Contributed to PCI DSS 4.0 Level 1 compliance-oriented infrastructure controls.`,
   },
 ]

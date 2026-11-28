@@ -53,8 +53,12 @@ export const MAIN_NAV: NavItem<Route>[] = [
     href: "/#projects",
   },
   {
-    title: "Blog",
-    href: "/blog",
+    title: "Stack",
+    href: "/#stack",
+  },
+  {
+    title: "Recognition",
+    href: "/#recognition",
   },
 ]
 
