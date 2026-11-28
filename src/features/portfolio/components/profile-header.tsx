@@ -1,6 +1,6 @@
 import { USER } from "@/features/portfolio/data/user"
 
-import { DiameterDimension } from "./diameter-dimension"
+
 import { ProfileTaglines } from "./profile-taglines"
 import { PronounceMyName } from "./pronounce-my-name"
 import { VerifiedIcon } from "./verified-icon"
@@ -38,11 +38,7 @@ export function ProfileHeader() {
               />
               <div className="pointer-events-none absolute inset-0 rounded-[inherit] inset-ring-1 inset-ring-foreground dark:inset-ring-foreground/20" />
 
-              {/* The label assumes size-40 (sm+); the gutter fits it from lg. */}
-              <DiameterDimension
-                className="-z-1 hidden lg:block"
-                diameter={160}
-              />
+
             </div>
           </div>
         </div>
