@@ -64,7 +64,7 @@ export function ProfileHeader() {
             )}
           </div>
 
-          <ProfileTaglines className="h-12.5 border-t border-line py-1 pl-4 sm:h-9">
+          <ProfileTaglines className="min-h-12.5 border-t border-line py-2 pl-4 sm:min-h-9">
             {USER.taglines}
           </ProfileTaglines>
         </div>
