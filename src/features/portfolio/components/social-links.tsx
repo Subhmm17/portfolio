@@ -1,4 +1,5 @@
 import { addQueryParams } from "@/utils/url"
+import { FileDownIcon } from "lucide-react"
 
 import { UTM_PARAMS } from "@/config/site"
 import { Button } from "@/components/ui/button"
@@ -21,7 +22,7 @@ export function SocialLinks() {
       <h2 className="sr-only">Social links</h2>
 
       <PanelContent>
-        <ul className="flex flex-wrap gap-2">
+        <ul className="flex flex-wrap items-center gap-2">
           {SOCIAL_LINKS.map((item) => (
             <li key={item.name}>
               <Tooltip>
@@ -51,6 +52,20 @@ export function SocialLinks() {
               </Tooltip>
             </li>
           ))}
+          <li>
+            <Button
+              className="gap-1.5 hover:text-brand"
+              variant="eink"
+              size="sm"
+              nativeButton={false}
+              render={
+                <a href="/shubham-mishra-resume.pdf" download target="_blank">
+                  <FileDownIcon className="size-4" />
+                  Resume
+                </a>
+              }
+            />
+          </li>
         </ul>
       </PanelContent>
 
