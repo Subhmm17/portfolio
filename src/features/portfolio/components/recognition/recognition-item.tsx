@@ -26,8 +26,10 @@ import {
 import {
   AccentureIcon,
   AnimationsDevIcon,
+  AwsIcon,
   CourseraIcon,
   GoogleIcon,
+  KubernetesIcon,
   MetaIcon,
   MicrosoftIcon,
   VercelIcon,
@@ -51,9 +53,11 @@ const KIND_LABELS: Record<RecognitionKind, string> = {
 const ISSUER_ICONS: Record<string, React.ReactNode> = {
   accenture: <AccentureIcon />,
   animationsdev: <AnimationsDevIcon />,
+  aws: <AwsIcon />,
   copyright: <HugeiconsIcon icon={CopyrightIcon} />,
   coursera: <CourseraIcon />,
   google: <GoogleIcon />,
+  kubernetes: <KubernetesIcon />,
   meta: <MetaIcon />,
   microsoft: <MicrosoftIcon />,
   trademark: <HugeiconsIcon icon={Stamp01Icon} />,
