@@ -18,6 +18,12 @@ export const SOCIAL = {
     href: "https://www.linkedin.com/in/shubham-mishra2003",
     sameAs: true,
   },
+  substack: {
+    title: "Substack",
+    handle: "codeztales",
+    href: "https://codeztales.substack.com",
+    sameAs: true,
+  },
 } satisfies Record<string, SocialProfile>
 
 export type SocialName = keyof typeof SOCIAL
