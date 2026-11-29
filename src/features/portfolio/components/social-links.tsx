@@ -8,10 +8,7 @@ import {
   TooltipContent,
   TooltipTrigger,
 } from "@/components/ui/tooltip"
-import {
-  HandwrittenArrow,
-  HandwrittenNote,
-} from "@/features/portfolio/components/handwritten-note"
+
 import { Panel, PanelContent } from "@/features/portfolio/components/panel"
 import { SOCIAL_ICONS } from "@/features/portfolio/components/social-link-icons"
 import { SOCIAL_LINKS } from "@/features/portfolio/data/social-links"
@@ -21,8 +18,8 @@ export function SocialLinks() {
     <Panel className="screen-line-bottom-none screen-line-top-none">
       <h2 className="sr-only">Social links</h2>
 
-      <PanelContent>
-        <ul className="flex flex-wrap items-center gap-2">
+      <PanelContent className="flex flex-col items-center gap-3">
+        <ul className="flex flex-wrap items-center justify-center gap-2">
           {SOCIAL_LINKS.map((item) => (
             <li key={item.name}>
               <Tooltip>
@@ -67,12 +64,11 @@ export function SocialLinks() {
             />
           </li>
         </ul>
-      </PanelContent>
 
-      <HandwrittenNote className="-top-7 right-full mr-4 hidden w-20 flex-col items-end lg:flex">
-        <span className="-rotate-6">let&apos;s connect</span>
-        <HandwrittenArrow className="size-7 translate-x-3 -scale-x-100 -rotate-6" />
-      </HandwrittenNote>
+        <p className="font-handwritten text-sm tracking-tight text-muted-foreground select-none">
+          let&apos;s connect
+        </p>
+      </PanelContent>
     </Panel>
   )
 }
