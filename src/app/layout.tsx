@@ -15,6 +15,7 @@ import {
 import { fontVariables } from "@/lib/fonts"
 import { JsonLdScript } from "@/lib/json-ld"
 import { Providers } from "@/components/providers"
+import { ChatWidget } from "@/features/chat/components/chat-widget"
 import { USER } from "@/features/portfolio/data/user"
 
 function getWebSiteJsonLd(): WithContext<WebSite> {
@@ -111,6 +112,7 @@ export default function RootLayout({
       <body>
         <Providers>
           <NuqsAdapter>{children}</NuqsAdapter>
+          <ChatWidget />
         </Providers>
       </body>
     </html>
