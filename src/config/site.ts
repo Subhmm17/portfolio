@@ -70,7 +70,7 @@ export const MOBILE_NAV: NavItem<Route>[] = [
   ...MAIN_NAV,
 ]
 
-export const X_HANDLE = SOCIAL.x?.handle
+export const X_HANDLE: string | undefined = undefined
 export const GITHUB_USERNAME = SOCIAL.github.handle
 export const SOURCE_CODE_GITHUB_REPO = "Subhmm17/portfolio"
 export const SOURCE_CODE_GITHUB_URL = "https://github.com/Subhmm17/portfolio"
