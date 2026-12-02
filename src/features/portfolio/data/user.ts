@@ -7,7 +7,7 @@ export const USER: User = {
   username: "Subhmm17",
   gender: "male",
   pronouns: "he/him",
-  bio: "Site Reliability / DevOps Engineer with 5+ years building reliable, secure, and cost-efficient cloud platforms across AWS and GCP.",
+  bio: "Site Reliability / DevOps Engineer with 4+ years building reliable, secure, and cost-efficient cloud platforms across AWS and GCP.",
   taglines: [
     "Site Reliability / DevOps Engineer building reliable cloud platforms across AWS and GCP.",
     "Kubernetes, GitOps, observability, and FinOps — with production ownership.",
@@ -26,7 +26,7 @@ export const USER: User = {
       experienceId: "flah-cloud",
     },
   ],
-  about: `- Site Reliability / DevOps Engineer with 5+ years of experience owning cloud infrastructure, platform engineering, reliability, security, and automation across AWS and GCP.
+  about: `- Site Reliability / DevOps Engineer with 4+ years of experience owning cloud infrastructure, platform engineering, reliability, security, and automation across AWS and GCP.
 - Led GitOps re-platforming of 39 mobility microservices on GKE using Helm, ArgoCD, and Argo Rollouts; built SLO burn-rate alerting and resolved 4 customer-facing P0 incidents.
 - Drove GCP FinOps and governance: 8-cost-center optimization plan, 66% per-node Datadog/GKE compute reduction, and Cloud Custodian policy-as-code.
 - Designed multi-account, multi-region AWS infrastructure for a PCI DSS 4.0 Level 1 fintech platform with Transit Gateway, isolated CHD VPCs, Aurora Global Database DR, and ECS Fargate.
